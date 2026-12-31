@@ -2,12 +2,6 @@
   "cumulative_estimated": 1630,
   "history": [
     {
-      "cumulative": 1607,
-      "date": "2026-10-27",
-      "delta": 2,
-      "window_3d": 6
-    },
-    {
       "cumulative": 1608,
       "date": "2026-10-28",
       "delta": 1,
@@ -360,9 +354,15 @@
       "date": "2026-12-28",
       "delta": 0,
       "window_3d": 1
+    },
+    {
+      "cumulative": 1630,
+      "date": "2026-12-31",
+      "delta": 0,
+      "window_3d": 1
     }
   ],
-  "last_check": "2026-12-30T18:11:53.416391+00:00",
+  "last_check": "2026-12-31T16:53:24.566205+00:00",
   "last_milestone": 1000,
   "last_report": "2026-05-23",
   "last_seen_window_3d": 1,
